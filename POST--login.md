@@ -5,29 +5,41 @@
 Login the given user
 
 **Request**
+```json
+Method:
+>> PUT
 
-Headers
+Headers:
+>> Content-Type:              application/json
 
-* `Content-Type: application/json`
-
-```
-{username: "bobby", 
-password:  "password"}
+Body:
+{
+    "username": "bobby", 
+    "password":  "password"
+}
 ```
 
 **Response**
 
 **Success**
-```
-201 CREATED
+```json
+Headers:
+>> Status:  201
 
-{token: "12o3891p23nda==1299318"}
+Body:
+{
+    "token": "12o3891p23nda==1299318"
+}
 ```
 
 **Failure**
 
-```
-401 UNAUTHORIZED
+```json
+Headers:
+>> Status:  401
 
-{"error": "Invalid username or password"}
+Body:
+{
+    "error": "Invalid username or password"
+}
 ```
