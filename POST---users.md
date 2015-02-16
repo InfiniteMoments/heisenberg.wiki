@@ -6,25 +6,34 @@ Creates a new user
 
 **Request**
 
-Headers
+```json
+Method:
+>> POST
 
-* `Content-Type: application/json`
+Headers:
+>> Content-Type:              application/json
 
-```
-{name: "Bob Dylan", 
-username: "bobby", 
-password: "password", 
-email: "bobby@example.com"}
+Body:
+{
+    "name": "Bob Dylan", 
+    "username": "bobby", 
+    "password": "password", 
+    "email": "bobby@example.com"
+}
 ```
 
 **Response**
 
-```
-201 CREATED
+```json
+Headers:
+>> Status: 201
 
-{id: 1, 
-name: "Bob Dylan", 
-username: "bobby", 
-email: "bobby@example.com", 
-token: "920183(===1121"}
+Body:
+{
+    "id": 1, 
+    "name": "Bob Dylan", 
+    "username": "bobby", 
+    "email": "bobby@example.com", 
+    "token": "920183(===1121"
+}
 ```
