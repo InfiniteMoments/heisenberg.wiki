@@ -49,11 +49,18 @@ Headers:
 Body:
 {
     "errors": {
+        "name": [
+            "can't be blank"
+        ],
         "username": [
-            "has already been taken"
+            "can't be blank",
+            "is invalid"
         ],
         "email": [
             "has already been taken"
+        ],
+        "password": [
+            "is too short (minimum is 6 characters)"
         ]
     }
 }
