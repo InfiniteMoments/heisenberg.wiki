@@ -7,7 +7,7 @@ Login the given user
 **Request**
 ```json
 Method:
->> PUT
+>> POST
 
 Headers:
 >> Content-Type:              application/json
