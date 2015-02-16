@@ -8,7 +8,7 @@ Creates a new user
 
 Headers
 
-* `Content-Type application/json`
+* `Content-Type: application/json`
 
 ```
 {name: "Bob Dylan", 
