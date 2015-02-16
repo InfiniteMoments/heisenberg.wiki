@@ -25,6 +25,8 @@ Body:
 
 **Response**
 
+**Success**
+
 ```json
 Headers:
 >> Status: 201
@@ -36,5 +38,23 @@ Body:
     "username": "bobby", 
     "email": "bobby@example.com", 
     "token": "920183(===1121"
+}
+```
+
+**Failure**
+```json
+Headers:
+>> Status: 422
+
+Body:
+{
+    "errors": {
+        "username": [
+            "has already been taken"
+        ],
+        "email": [
+            "has already been taken"
+        ]
+    }
 }
 ```
