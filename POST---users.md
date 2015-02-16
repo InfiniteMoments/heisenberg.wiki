@@ -20,7 +20,7 @@ email: "bobby@example.com"}
 **Response**
 
 ```
-201 Created
+201 CREATED
 
 {id: 1, 
 name: "Bob Dylan", 
