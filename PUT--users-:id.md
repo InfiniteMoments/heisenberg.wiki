@@ -6,24 +6,35 @@ Updates the given user details
 
 **Request**
 
-Headers
+```json
+Method:
+>> PUT
 
-* `Content-Type: application/json`
-* `Authorization: Bearer <token>`
+Headers:
+>> Content-Type: application/json
+>> Authorization: Bearer <token>
 
+Body:
+{
+    "name": "Bob Dylan Jr.", 
+    "password": "new_password", 
+    "email": "bobby@example.com"
+}
 ```
-{name: "Bob Dylan Jr.", 
-password: "new_password" [optional], 
-email: "bobby@example.com"}
-```
+
+**Note: password field is optional, send it only when user changes their password**
 
 **Response**
 
-```
-200 OK
+```json
+Headers:
+>> Status:  200
 
-{id: 1, 
-name: "Bob Dylan Jr.", 
-username: "bobby", 
-email: "bobby@example.com"}
+Body:
+{
+    "id": 1, 
+    "name": "Bob Dylan Jr.", 
+    "username": "bobby", 
+    "email": "bobby@example.com"
+}
 ```
