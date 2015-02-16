@@ -27,6 +27,8 @@ Body:
 
 **Response**
 
+**Success**
+
 ```json
 Headers:
 >> Status:  200
@@ -39,3 +41,23 @@ Body:
     "email": "bobby@example.com"
 }
 ```
+
+**Failure**
+```json
+Headers:
+>> Status:  422
+
+Body:
+{
+    "errors": {
+        "name": [
+            "can't be blank"
+        ],
+        "email": [
+            "has already been taken"
+        ],
+        "password": [
+            "is too short (minimum is 6 characters)"
+        ]
+    }
+}
