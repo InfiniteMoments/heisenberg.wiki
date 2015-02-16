@@ -6,13 +6,17 @@ Logout the logged in user
 
 **Request**
 
-Headers
+```json
+Method:
+>> DELETE
 
-* `Content-Type: application/json`
-* `Authorization: Bearer <token>`
+Headers:
+>> Content-Type:              application/json
+```
 
 **Response**
 
-```
-200 OK
+```json
+Headers:
+>> Status:  200
 ```
