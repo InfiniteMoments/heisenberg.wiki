@@ -20,6 +20,8 @@ email: "bobby@example.com"}
 **Response**
 
 ```
+200 OK
+
 {id: 1, 
 name: "Bob Dylan Jr.", 
 username: "bobby", 
