@@ -14,6 +14,8 @@ Headers
 **Response**
 
 ```
+200 OK
+
 {id: 1, 
 name: "Bob Dylan", 
 username: "bobby , 
