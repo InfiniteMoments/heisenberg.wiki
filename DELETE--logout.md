@@ -21,4 +21,7 @@ Headers:
 ```json
 Headers:
 >> Status:  200
+
+Body:
+{}
 ```
