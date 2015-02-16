@@ -22,6 +22,7 @@ email: "bobby@example.com"}
 ```
 201 Created
 
+**Body**
 {id: 1, 
 name: "Bob Dylan", 
 username: "bobby", 
