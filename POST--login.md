@@ -29,7 +29,11 @@ Headers:
 
 Body:
 {
-    "token": "12o3891p23nda==1299318"
+    "id": 1, 
+    "name": "Bob Dylan", 
+    "username": "bobby", 
+    "email": "bobby@example.com", 
+    "token": "920183(===1121"
 }
 ```
 
